@@ -1,0 +1,10 @@
+[theme]
+base = "light"
+primaryColor = "#2066A3"
+backgroundColor = "#f4f7fb"
+secondaryBackgroundColor = "#e9eff6"
+textColor = "#182c43"
+font = "sans serif"
+
+[server]
+address = "127.0.0.1"
